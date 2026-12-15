@@ -1,9 +1,0 @@
-streamlit
-requests
-pandas
-pypdf
-python-docx
-Pillow
-pytesseract
-SpeechRecognition
-gTTS
